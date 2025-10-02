@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hot Air Ballooning</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Passion+One:wght@400;700;900&family=Yesteryear&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 928px;
+        height: auto;
+        background: white;
+        border: 1px solid dimgray;
+        box-shadow: 2px 3px 6px gray;
+        margin: 0 auto;
+    } main {
+        width: 768px;
+        height: 768px;
+        margin: 36px auto;
+        // border: 1px dashed gray;
+        display: grid;
+        grid-gap: 0px;
+        grid-template: repeat(3,256px) / repeat(2,384px);
+    } header img {
+        width: 100%;
+        // margin-bottom: 24px;
+    } header h1 {
+        font: 48pt/1.4em 'Oswald';
+        text-align: center;
+        margin-top: 24px;
+        text-shadow: 2px 3px 6px olive;
+    } main img {
+        width: 384px;
+    } main img:nth-child(1) {
+        grid-area: 1/1/2/2;
+    } main img:nth-child(2) {
+        grid-area: 2/1/3/2;
+    } main img:nth-child(3) {
+        grid-area: 3/1/4/2;
+    } main img:nth-child(4) {
+        grid-area: 1/2/2/4;
+    } main p {
+        font: 14pt/1.4em Georgia, serif;
+        margin-bottom: 12px;
+    } li {
+        width: 20%;
+        height: 35px;
+        border-radius: 6px;
+        list-style: none;
+        text-align: center;
+        font: 14pt/1.8em Roboto, sans-serif;
+        background: rgba(125,147,151,0.50);
+        margin: 0 auto;
+        display: block;
+    } a li {
+        color: black;
+        text-decoration: none;
+    } a li:hover {
+        background: lightgray;
+    } li:last-child {
+        border-left: 1px solid white;
+    } ul li ul li {
+        visibility: hidden;
+        width: 100%;
+        float: none;
+    } ul li:hover li {
+        visibility: visible;
+    } a {
+        text-decoration: none;
+    } footer {
+        width: 80%;
+        height: auto;
+        min-height: 100px;
+        margin: 0 auto 48px auto;
+        // border: 1px dashed dimgray;
+    } footer p {
+        font: 14pt/1.4em Georgia, serif;
+    } footer h2 {
+        font: bold 14pt/1.4em Georgia, serif;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <header>
+            <img src="zing7.jpg" />
+           <h1>Graphic Design Works</h1>
+        </header>
+        <main>
+            <img src="zing6.jpg" />
+            <img src="zing3.jpg" />
+            <img src="zing5.jpg" />
+            <img style="height: 296%;" src="zing4.jpg" />
+        </main>
+    
+
+    </div>
+</body>
+</html>
